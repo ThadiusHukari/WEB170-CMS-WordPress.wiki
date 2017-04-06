@@ -23,7 +23,7 @@
 
    
 **04/21/17**
-- [Install / Set Up WordPress & Create Template Files] ()
+- [Install / Set Up WordPress & Create Template Files]()
 
 
 **04/28/17**
